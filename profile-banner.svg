@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 186" width="960" height="186" role="img" aria-label="Sameer Shedge — Python Developer, AI/ML and Backend Engineering">
+<defs>
+<linearGradient id="bg"><stop stop-color="#101829"/><stop offset="1" stop-color="#112e42"/></linearGradient>
+<path id="wire" d="M640 93H702L760 35H965 M702 93L760 151H965 M744 93H965 M790 65H860L900 25H965 M790 121H860L900 161H965"/>
+</defs>
+<style>
+@keyframes flow{to{stroke-dashoffset:-258}}
+@keyframes blink{50%{opacity:.2}}
+@media (prefers-reduced-motion:no-preference){.flow{animation:flow 4s linear infinite}.cursor{animation:blink 2s ease-in-out infinite}}
+</style>
+<rect width="960" height="186" rx="18" fill="url(#bg)"/>
+<g fill="none" stroke-width="2"><use href="#wire" stroke="#305571"/><use class="flow" href="#wire" stroke="#5eead4" stroke-dasharray="18 240"/></g>
+<g fill="#83bfff"><circle cx="640" cy="93" r="5"/><circle cx="744" cy="93" r="5"/><circle cx="790" cy="65" r="5"/><circle cx="790" cy="121" r="5"/></g>
+<text x="40" y="91" font-family="Arial,sans-serif" font-size="54" font-weight="700" fill="#f8fafc"><tspan fill="#5eead4">&gt; </tspan>Sameer Shedge<tspan class="cursor" fill="#5eead4">_</tspan></text>
+<text x="44" y="137" font-family="Arial,sans-serif" font-size="24" fill="#c4dfef">Python Developer · AI/ML · Backend Engineering</text>
+</svg>
